@@ -1,84 +1,148 @@
-# Cloned bot: Temp_Mail_ASBot - chat bot
-It is repository for chat bot: [@Cloned bot: Temp_Mail_ASBot](https://t.me/Cloned bot: Temp_Mail_ASBot)
+<div align="center">
 
-## What it is?
-This repository can be imported to [Bots.Business](https://bots.business) as a worked chat bot.
+<img src="https://i.ibb.co/69NRzGJ/photo-2026-06-09-12-04-20.jpg" width="180" style="border-radius:50%;">
 
-[Bots.Business](https://bots.business) - it is probably the first CBPaaS - Chat Bot Platform as a Service.
+# 📧 Temp Mail Bot
 
-A CBPaaS is a cloud-based platform that enables developers to create chatbots without needing to build backend infrastructure.
+### Create Instant Temporary Emails & Receive Mails Directly Inside Telegram
 
-## Create your own bot for Telegram from this Git repo
+<a href="https://t.me/Temp_Mail_ASBot">
+  <img src="https://img.shields.io/badge/Telegram-Temp_Mail_ASBot-blue?style=for-the-badge&logo=telegram">
+</a>
 
-How to create bot?
-1. Create bot with [@BotFather](https://telegram.me/BotFather) and take Secret Token
-2. Create bot in App and add Secret Token
-3. Add Public Key from App as [Deploy key](https://developer.github.com/v3/guides/managing-deploy-keys/#deploy-keys) with read access (and write access for bot exporting if you need it)
-4. Do import for this git repo
+</div>
 
-Now you can talk with yours new Telegram Bot
+---
 
-See [more](https://help.bots.business/getting-started)
+## 🚀 About
 
-## Commands - in commands folder
-File name - it is command name (Bot it can be rewritten in command description)
+**Temp Mail Bot** allows users to create temporary disposable email addresses and receive OTPs, verification emails, and other messages directly inside Telegram.
 
-Command can have: `name`, `help`, `aliases` (second names), `answer`, `keyboard`, `scnarios` (for simple logic) and other options.
+Built using **BJS (Bots.Business JavaScript)** on the **Bots.Business App**, a Telegram bot hosting and development platform.
 
-### Command description
-It is file header:
+### 🤖 Bot Information
 
-    /*CMD
-      command: /test
-      help: this is help for ccommand
-      need_reply: [ true or false here ]
-      auto_retry_time: [ time in sec ]
-      answer: it is example answer for /test command
-      keyboard: button1, button2
-      aliases: /test2, /test3
-    CMD*/
+- **Bot Name:** Temp Mail Bot
+- **Username:** [@Temp_Mail_ASBot](https://t.me/Temp_Mail_ASBot)
 
-See [more](https://help.bots.business/commands)
+---
 
-### Command body
-It is command code in JavaScript.
-Use Bot Java Script for logic in command.
+## 📸 Screenshots
 
-For example:
-> Bot.sendMessage(2+2);
+<p align="center">
+  <img src="https://i.ibb.co/Xx0qBQtp/photo-1-2026-06-09-11-59-37.jpg" width="220">
+  <img src="https://i.ibb.co/YF8zN6BC/photo-2-2026-06-09-11-59-37.jpg" width="220">
+</p>
 
-See [more](https://help.bots.business/scenarios-and-bjs)
+<p align="center">
+  <img src="https://i.ibb.co/0prwdnx2/photo-3-2026-06-09-11-59-37.jpg" width="220">
+  <img src="https://i.ibb.co/b5Tz95VD/photo-4-2026-06-09-11-59-37.jpg" width="220">
+</p>
 
+---
 
-## Libraries - in libs folder
-You can store common code in the libs folder. File name - it is library name.
+## ✨ Features
 
-For example code in myLib.js:
+- 📧 Generate temporary emails instantly
+- 📩 Receive emails directly inside Telegram
+- ♾️ Unlimited disposable email creation
+- ⚡ Real-time inbox updates
+- 🗑️ Delete emails for better privacy
+- 🎯 Simple and easy-to-use interface
 
-    function hello(){ Bot.sendMessage("Hello from lib!") }
-    function goodbye(name){ Bot.sendMessage("Goodbye, " + name) }
+---
 
-    publish({
-      sayHello: hello,
-      sayGoodbyeTo: goodbye
-    })
+## 📄 What Can You Receive?
 
-then you can run in any bot's command:
+- OTP Codes
+- Verification Emails
+- Registration Emails
+- Password Reset Emails
+- Notifications
+- Any Normal Email Messages
 
-    Libs.myLib.hello()
-    Libs.myLib.sayGoodbyeTo("Alice")
+All directly inside Telegram.
 
-See [more](https://help.bots.business/git/library)
+---
 
-## Other bots example
-See other bots examples in the [github](https://github.com/bots-business?utf8=✓&tab=repositories&q=&type=public&language=javascript) or in the [Bot Store](https://bots.business/)
+## 🛠️ Made With
 
+- **Bots.Business JavaScript (BJS)**
+- **Bots.Business App**
+- **Telegram Bot API**
 
-## Other help
-[Help.bots.business](https://help.bots.business)
+---
 
-## API
-See [API](https://api.bots.business/docs#/docs/summary)
+# 🚀 Deployment Guide
 
+### 1️⃣ Install Bots.Business App
 
-![](https://bots.business/images/web-logo.png)
+Download the Bots.Business App from Google Play Store:
+
+https://play.google.com/store/apps/details?id=bb_app.com.bots.business&hl=en_IN
+
+### 2️⃣ Create an Account
+
+Sign up inside the app and click **Create New Bot**.
+
+### 3️⃣ Create a Telegram Bot
+
+Open **@BotFather** on Telegram and create a new bot.
+
+Copy the **Bot Token**.
+
+### 4️⃣ Add Bot Token
+
+Paste the token inside the Bots.Business App and create your bot.
+
+### 5️⃣ Import This Repository
+
+Go to:
+
+**Tools → Import From Git Repository**
+
+Paste this repository URL and import it.
+
+### 6️⃣ Configure Bot
+
+Open the Commands section and edit the required values with your own details.
+
+### 7️⃣ Launch
+
+Click **Launch Bot**.
+
+✅ Your Temp Mail Bot is now deployed.
+
+---
+
+## 🎥 Video Tutorial
+
+Watch the complete deployment tutorial:
+
+<a href="https://youtu.be/tAF_eJ3WXnI">
+  <img src="https://img.shields.io/badge/Watch-Tutorial-red?style=for-the-badge&logo=youtube">
+</a>
+
+---
+
+## 🤝 Credits
+
+### ©️ Bot Creator
+**Coder Ajinkya**
+
+Telegram: https://t.me/coderajinkya
+
+### 👨‍💻 Publisher
+**Kids Coder**
+
+Telegram: https://t.me/kidscoder
+
+---
+
+<div align="center">
+
+### ⭐ Star this repository if you found it useful!
+
+Made with ❤️ using Bots.Business
+
+</div>
