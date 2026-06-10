@@ -119,7 +119,7 @@ Click **Launch Bot**.
 
 Watch the complete deployment tutorial:
 
-<a href="https://youtu.be/tAF_eJ3WXnI">
+<a href="https://youtu.be/LjhaV6NlxRk">
   <img src="https://img.shields.io/badge/Watch-Tutorial-red?style=for-the-badge&logo=youtube">
 </a>
 
